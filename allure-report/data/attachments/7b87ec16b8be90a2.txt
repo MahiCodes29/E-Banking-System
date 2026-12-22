@@ -1,0 +1,3 @@
+Application opened successfully
+waited for 3 seconds
+personal banking login is completed

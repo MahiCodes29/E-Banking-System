@@ -1,0 +1,2 @@
+Application opened successfully
+waited for 3 seconds

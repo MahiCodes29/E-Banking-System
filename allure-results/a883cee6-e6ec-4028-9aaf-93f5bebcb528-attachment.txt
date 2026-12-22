@@ -1,0 +1,4 @@
+Application opened successfully
+Admin login is completed
+clicked on employee
+employee is added successfully

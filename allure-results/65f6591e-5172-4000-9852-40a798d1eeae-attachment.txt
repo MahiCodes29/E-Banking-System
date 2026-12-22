@@ -1,0 +1,6 @@
+Application opened successfully
+personal banking login is completed
+account balance is visible
+All transactions are visible
+profile is visible
+waited for 3 seconds

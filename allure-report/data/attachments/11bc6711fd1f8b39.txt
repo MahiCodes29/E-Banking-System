@@ -1,0 +1,5 @@
+Application opened successfully
+waited for 3 seconds
+Admin login is completed
+waited for 3 seconds
+logout is completed
