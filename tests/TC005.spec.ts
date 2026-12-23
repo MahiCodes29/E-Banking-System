@@ -2,7 +2,7 @@ import {test} from '@playwright/test'
 import { Baseclass } from '../utils/Baseclass'
 import { commanfun } from '../utils/Commonfun'
 import { EmployeeLogin } from '../pages/Employee_Login'
-import {CustomerModule} from '../pages/EmployeeCustomerModule'
+import {CustomerModule} from '../pages/Employee_CustomerModule'
 
 test('customermodule',async({page})=>{
 

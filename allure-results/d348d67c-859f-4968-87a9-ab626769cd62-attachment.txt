@@ -1,0 +1,2 @@
+Application opened successfully
+Admin login is completed

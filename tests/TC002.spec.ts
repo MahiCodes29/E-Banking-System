@@ -2,7 +2,7 @@ import { test } from '@playwright/test';
 import { Baseclass } from '../utils/Baseclass';
 import { commanfun } from '../utils/Commonfun';
 import { Loginpage } from '../pages/Admin_login';
-import { EmpModule } from '../pages/AdminEmployeeModule';
+import { EmpModule } from '../pages/Admin_EmployeeModule';
 test('Employee module', async ({ page }) => {
 
     // assign page reference to Baseclass

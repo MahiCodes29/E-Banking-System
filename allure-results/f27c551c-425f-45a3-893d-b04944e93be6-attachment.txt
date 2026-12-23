@@ -1,0 +1,5 @@
+Application opened successfully
+personal banking login is completed
+add cheque book request is submitted
+cheque book request view is opened
+waited for 3 seconds

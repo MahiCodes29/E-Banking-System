@@ -1,7 +1,7 @@
 import { Baseclass } from "../utils/Baseclass"
 import { commanfun } from "../utils/Commonfun"
 import { Loginpage } from "../pages/Admin_login"
-import { Branch } from "../pages/AdminBranchesModule";
+import { Branch } from "../pages/Admin_BranchesModule";
 import {test} from "@playwright/test";
  
 test ('branch_module', async ({ page }) => {
