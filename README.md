@@ -11,6 +11,7 @@ A Playwright automation testing project for e-banking workflows using TypeScript
 ## Automated Workflows
 ## Automated Workflows
 
+
 ```text
                     E-BANKING APPLICATION
                             |
@@ -18,24 +19,26 @@ A Playwright automation testing project for e-banking workflows using TypeScript
           |                 |                 |
         ADMIN             EMPLOYEE          CUSTOMER
           |                 |                 |
-     +----+----+       +----+----+       +----+----+
-     |         |       |         |       |         |
-   Login   Employee  Login   Customer  Login   Personal
-     |     Management  |     Management  |      Details
-     |         |       |         |       |     Management
-   Branch      |     Bank        |      Logout      |
- Management   Logout Management Logout           Logout
-     |
-   Logout
+        Login              Login             Login
+          |                 |                 |
+   Employee Management  Customer Management  Personal Details
+          |                 |                Management
+   Branch Management    Bank Management        |
+          |                 |                 |
+        Logout             Logout             Logout
 ```
 
-   Project_Banking
+
+  ## Project Structure
+
+```text
+Project_Banking
 │
-├── .github
-│   └── workflows
+├── .github/
+│   └── workflows/
 │       └── playwright.yml
 │
-├── pages
+├── pages/
 │   ├── Admin_BranchesModule.ts
 │   ├── Admin_EmployeeModule.ts
 │   ├── Admin_login.ts
@@ -49,7 +52,7 @@ A Playwright automation testing project for e-banking workflows using TypeScript
 │   ├── Employee_logout.ts
 │   └── Verifypage.ts
 │
-├── tests
+├── tests/
 │   ├── TC001.spec.ts
 │   ├── TC002.spec.ts
 │   ├── TC003.spec.ts
@@ -60,10 +63,11 @@ A Playwright automation testing project for e-banking workflows using TypeScript
 │   ├── TC008.spec.ts
 │   └── TC009.spec.ts
 │
-├── utils
+├── utils/
 │   ├── Baseclass.ts
 │   └── Commonfun.ts
 │
 ├── package.json
 ├── playwright.config.ts
 └── README.md
+``
