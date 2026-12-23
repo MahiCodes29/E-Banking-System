@@ -9,28 +9,25 @@ A Playwright automation testing project for e-banking workflows using TypeScript
 - Git
 - GitHub
 ## Automated Workflows
-flowchart TD
-    A["E-Banking Application"] --> B["Admin"]
-    A --> C["Employee"]
-    A --> D["Customer"]
+## Automated Workflows
 
-    B --> B1["Login"]
-    B1 --> B2["Employee Management"]
-    B2 --> B3["Branch Management"]
-    B3 --> B4["Logout"]
-
-    C --> C1["Login"]
-    C1 --> C2["Customer Management"]
-    C2 --> C3["Bank Management"]
-    C3 --> C4["Logout"]
-
-    D --> D1["Login"]
-    D1 --> D2["Personal Details Management"]
-    D2 --> D3["Logout"]
-
-    B4 --> E["End"]
-    C4 --> E
-    D3 --> E
+```text
+                    E-BANKING APPLICATION
+                            |
+          +-----------------+-----------------+
+          |                 |                 |
+        ADMIN             EMPLOYEE          CUSTOMER
+          |                 |                 |
+     +----+----+       +----+----+       +----+----+
+     |         |       |         |       |         |
+   Login   Employee  Login   Customer  Login   Personal
+     |     Management  |     Management  |      Details
+     |         |       |         |       |     Management
+   Branch      |     Bank        |      Logout      |
+ Management   Logout Management Logout           Logout
+     |
+   Logout
+```
 
    Project_Banking
 │
