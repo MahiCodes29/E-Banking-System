@@ -9,7 +9,6 @@ A Playwright automation testing project for e-banking workflows using TypeScript
 - Git
 - GitHub
 ## Automated Workflows
-## Automated Workflows
 
 
 ```text
