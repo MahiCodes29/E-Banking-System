@@ -1,5 +1,6 @@
 ## E-Banking Playwright Automation
-Developed a Playwright automation framework using TypeScript and the Page Object Model to test admin, employee, and customer workflows in a banking application.## Tech Stack
+Developed a Playwright automation framework using TypeScript and the Page Object Model to test admin, employee, and customer workflows in a banking application.
+## Tech Stack
 - TypeScript
 - Playwright Test
 - Page Object Model (POM)
